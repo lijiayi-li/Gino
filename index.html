@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="顾金昊 JinHao 的设计作品集。">
+  <meta name="theme-color" content="#f4ede7">
+  <title>Gino</title>
+  <link rel="icon" href="assets/gino-icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css?v=1206-about-layout">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至作品</a>
+  <header class="site-header" id="siteHeader">
+    <nav class="site-nav" aria-label="主导航">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="navItems"><span></span><span></span><span></span></button>
+      <div class="nav-items" id="navItems">
+        <a href="#home" data-route="home">主页/home</a>
+        <a href="#work" data-route="work">作品/work</a>
+        <a href="#about" data-route="about">关于/about</a>
+      </div>
+    </nav>
+    <a class="brand" href="#home" aria-label="Gino，返回首页"><img src="assets/gino.png" width="2184" height="699" alt="Gino"></a>
+    <a class="search-link" href="#work" id="searchLink">search</a>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <aside id="sectionDots" class="section-dots" aria-label="精选项目导航"></aside>
+  <dialog class="lightbox" id="lightbox" aria-label="查看完整作品图片"><button class="lightbox-close" aria-label="关闭图片" type="button">关闭 ×</button><img alt=""><button class="lightbox-prev" aria-label="上一张" type="button">←</button><button class="lightbox-next" aria-label="下一张" type="button">→</button></dialog>
+  <script type="module" src="app.js?v=1206-about-layout"></script>
+</body>
+</html>
